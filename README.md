@@ -69,9 +69,6 @@ wfdb
 - PYNQ-Z2 (Zynq-7000 SoC)
 - Vivado block design: PS + AXI DMA + FIR Compiler IP, Q15 fixed-point arithmetic
 
-## Citation
-
-If referencing this work, cite the JEET (Springer) submission (add full citation once published/accepted).
 
 ## License
 
